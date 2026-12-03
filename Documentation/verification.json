@@ -1,0 +1,142 @@
+{
+  "editmode": {
+    "total": "36",
+    "passed": "36",
+    "failed": "0",
+    "skipped": "0",
+    "result": "Passed"
+  },
+  "playmode": {
+    "total": "16",
+    "passed": "16",
+    "failed": "0",
+    "skipped": "0",
+    "result": "Passed"
+  },
+  "lan": {
+    "host": {
+      "mode": "host",
+      "phase": "Outbound",
+      "role": "Navigator",
+      "error": "",
+      "connected": true,
+      "grenade": false,
+      "kills": 2,
+      "bulletKills": 1,
+      "players": 3,
+      "rounds": 100,
+      "reserve": 200,
+      "shots": 100,
+      "collisionSequence": 1,
+      "hp": 47.0,
+      "fps": 0.0,
+      "worstFrameMs": 0.0,
+      "measuredSeconds": 0.0,
+      "width": 640,
+      "height": 480,
+      "position": {
+        "x": 151.37513732910156,
+        "y": 0.1550000011920929,
+        "z": -1.8045322576654144e-05
+      }
+    },
+    "driver": {
+      "mode": "driver",
+      "phase": "Disconnected",
+      "role": "Driver",
+      "error": "A player disconnected. The session has ended.",
+      "connected": false,
+      "grenade": false,
+      "kills": 2,
+      "bulletKills": 1,
+      "players": 3,
+      "rounds": 100,
+      "reserve": 200,
+      "shots": 100,
+      "collisionSequence": 1,
+      "hp": 47.0,
+      "fps": 0.0,
+      "worstFrameMs": 0.0,
+      "measuredSeconds": 0.0,
+      "width": 640,
+      "height": 480,
+      "position": {
+        "x": 151.37449645996094,
+        "y": 0.1550000011920929,
+        "z": -1.8045246179099195e-05
+      }
+    },
+    "gunner": {
+      "mode": "gunner",
+      "phase": "Disconnected",
+      "role": "Gunner",
+      "error": "A player disconnected. The session has ended.",
+      "connected": false,
+      "grenade": false,
+      "kills": 2,
+      "bulletKills": 1,
+      "players": 3,
+      "rounds": 100,
+      "reserve": 200,
+      "shots": 100,
+      "collisionSequence": 1,
+      "hp": 47.0,
+      "fps": 0.0,
+      "worstFrameMs": 0.0,
+      "measuredSeconds": 0.0,
+      "width": 640,
+      "height": 480,
+      "position": {
+        "x": 151.37448120117188,
+        "y": 0.1550000011920929,
+        "z": -1.804524436010979e-05
+      }
+    },
+    "extra": {
+      "mode": "extra",
+      "phase": "Disconnected",
+      "role": "None",
+      "error": "Room is full (3 players).",
+      "connected": false,
+      "grenade": true,
+      "kills": 0,
+      "bulletKills": 0,
+      "players": 0,
+      "rounds": 100,
+      "reserve": 300,
+      "shots": 0,
+      "collisionSequence": 0,
+      "hp": 100.0,
+      "fps": 0.0,
+      "worstFrameMs": 0.0,
+      "measuredSeconds": 0.0,
+      "width": 640,
+      "height": 480,
+      "position": {
+        "x": 0.0,
+        "y": 0.1550000011920929,
+        "z": 0.0
+      }
+    }
+  },
+  "handling": {
+    "model": "arcade, fixed chassis height on current flat map; immediate steering; grounded wheel visuals",
+    "scenario": "19.4 m/s left/right/release; immediate reversal; low-speed turn; asphalt edges and wall impact; wheel mesh ground contact",
+    "peakYawRadiansPerSecond": 0.61,
+    "peakLateralSpeed": 1.601,
+    "peakChassisY": 0.05,
+    "groundedWheels": 4,
+    "testsPassed": 5
+  },
+  "terrain": {
+    "offRoadSpeedMultiplier": 0.55,
+    "rockDamageCap": 3,
+    "tests": [
+      "LeavingRoadSlowsTruckAndReturningRestoresSpeed",
+      "TreeStopsTruckAndDamagesIt",
+      "SmallRockCausesLimitedDamageWithoutBounce"
+    ],
+    "menuScreenshot": "Artifacts/menu-fixed.png",
+    "lanImpactSignalVerified": true
+  }
+}
